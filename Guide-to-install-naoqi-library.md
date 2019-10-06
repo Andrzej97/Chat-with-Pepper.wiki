@@ -1,0 +1,1 @@
+Steps which needs to be done to install `naoqi` library which contains all functions necessary to reach connection witch Pepper modules 
