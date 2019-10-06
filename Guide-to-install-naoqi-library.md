@@ -19,7 +19,7 @@ If following error occurred you are not done yet :(
 `ImportError: libqipython.so: cannot open shared object file: No such file or directory.`
 Keep going! 
 
-You `boost` library version is probably incorrect in this case, highest supported version which can be used is **1.55**.
+Your `boost` library version is probably incorrect in this case, highest supported version which can be used is **1.55**.
 
 4. You nedd `g++-4.8` (you probably have higher version). Remember that is not recommended for your operating system to change `g++-` version so install is only as alternative. 
 
