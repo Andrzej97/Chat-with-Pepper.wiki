@@ -12,3 +12,8 @@ to run container with `name` = _pepper_app_:
 
 delete dangling images: `docker rmi $(docker images --filter "dangling=true" -q --no-trunc) --force`
 
+
+***
+
+
+to run:   docker-compose run --name pepper_app app
